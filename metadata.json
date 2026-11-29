@@ -1,0 +1,6 @@
+{
+  "name": "AegisCore - Intelligent Incident Detection & Response Engine",
+  "description": "Real-time statistical anomaly detection, microservice dependency cascading failure correlation, and automated incident response engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
